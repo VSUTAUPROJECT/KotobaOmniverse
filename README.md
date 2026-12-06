@@ -1,7 +1,7 @@
 # KotobaOmniverse
 A VIBECODED vocaloid/synthv job plugin written in LUA that converts several language's words into the X-SAMPA phonemes of any language vocaloid or synthv supports.
 
-It supports 350 Languages as of 11/30/26
+It supports 500 Languages as of 12/2/26
 
 It can convert into the X-SAMPA phonemes of Japanese, Chinese, Korean, English, and Spanish, and for SynthV, Cantonese. 
 
